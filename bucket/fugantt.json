@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Gantt chart built around Japanese practice: plan against actual, counted in working days",
   "homepage": "https://github.com/fu-foo/fugantt",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fu-foo/fugantt/releases/download/v1.4.1/fugantt-windows-x86_64.zip",
-      "hash": "3bca3cbd09e62ebc478f781f692ad787d88db2a69cb1d01889ebc3f78c307e06",
+      "url": "https://github.com/fu-foo/fugantt/releases/download/v1.4.2/fugantt-windows-x86_64.zip",
+      "hash": "bc043cd33415c2d80a5dc5cac9858deaf8188f9f2517f46222ec0e9e2df7d7ac",
       "extract_dir": "fugantt-windows-x86_64"
     }
   },
