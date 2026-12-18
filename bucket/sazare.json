@@ -1,12 +1,12 @@
 {
-  "version": "0.33.3",
+  "version": "1.0.0",
   "description": "Single-binary FHIR R4 server — the easiest way to run FHIR locally",
   "homepage": "https://github.com/fu-foo/fhir-sazare",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fu-foo/fhir-sazare/releases/download/v0.33.3/sazare-server-windows-amd64.zip",
-      "hash": "80704391882d8519c2caf7478e0a430543fa98036ae88b369bc4e33e950616cf"
+      "url": "https://github.com/fu-foo/fhir-sazare/releases/download/v1.0.0/sazare-server-windows-amd64.zip",
+      "hash": "a1df3424dc814fabdb3f9511058cef4a6bd2ab1c6046c1e626dfaf560af10230"
     }
   },
   "bin": "sazare-server.exe",
